@@ -2,7 +2,6 @@
 
 A decentralized application for managing token vesting schedules and claiming airdrops, built with React and Ethereum smart contracts.
 
-![DApp Interface Preview](https://via.placeholder.com/800x400.png?text=DApp+Interface+Preview)
 
 ## Features
 
