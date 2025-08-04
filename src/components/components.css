@@ -1,0 +1,17 @@
+.navbar-container {
+  background-color: #a0c878 !important;
+}
+
+.navbar .nav-link {
+  color: #ddeb9d;
+}
+.active {
+  color: #faf6e9 !important;
+}
+/* .text {
+  color: #a0c878 !important;
+  background-color: #ddeb9d !important;
+} */
+.nav-link:hover {
+  color: #faf6e9 !important;
+}

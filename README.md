@@ -1,70 +1,97 @@
-# Getting Started with Create React App
+# Token Vesting & Airdrop DApp
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A decentralized application for managing token vesting schedules and claiming airdrops, built with React and Ethereum smart contracts.
 
-## Available Scripts
+![DApp Interface Preview](https://via.placeholder.com/800x400.png?text=DApp+Interface+Preview)
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- 🦊 MetaMask wallet integration
+- 📜 View vesting schedules with cliff/duration periods
+- 🎁 Claim vested tokens directly from the UI
+- 💰 Check token balances and transfer tokens
+- ✅ Merkle proof verification for airdrops
+- 📅 Human-readable date formatting
+- 🔄 Automatic balance refresh after transactions
+- 🛡 Error boundaries and network validation
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Prerequisites
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Node.js v16+
+- npm v9+
+- MetaMask browser extension
+- Sepolia testnet setup in MetaMask
 
-### `npm test`
+## Installation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+git clone https://github.com/your-username/token-vesting-airdrop-dapp.git
+cd token-vesting-airdrop-dapp
+npm install
+```
 
-### `npm run build`
+## Configuration
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Create a .env file in the root directory with:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```ini
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+REACT_APP_TOKEN_CONTRACT_ADDRESS=0x5C4Ce5240D563f76cA2af86dff446eb888897Ad5
+REACT_APP_AIRDROP_CONTRACT_ADDRESS=0xE6C8d1770846FB0cDCCDD84d6163F663C3f56285
+REACT_APP_VESTING_CONTRACT_ADDRESS=0x0B549f2c07Bccd36E2CD82bdCEF35ac2694DEFF9
+REACT_APP_CHAIN_ID=11155111
+```
 
-### `npm run eject`
+## Running the App
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm start
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Tech Stack
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- React.js
+- Web3React (Wallet Connectivity)
+- ethers.js (Blockchain Interactions)
+- Bootstrap (UI Components)
+- React Router (Navigation)
+- Smart Contracts
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+| Contract    | Address                                    |
+| ----------- | ------------------------------------------ |
+| ERC20 Token | 0x5C4Ce5240D563f76cA2af86dff446eb888897Ad5 |
+| Airdrop     | 0xE6C8d1770846FB0cDCCDD84d6163F663C3f56285 |
+| Vesting     | 0x0B549f2c07Bccd36E2CD82bdCEF35ac2694DEFF9 |
 
-## Learn More
+## Folder Structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```plainText
+src/
+├── components/
+│   ├── page_contents/      # Main page components
+│   ├── NavigationComponent.js
+│   └── WalletConnectButton.js
+├── contracts/              # ABI files
+├── utils/                  # Web3 helpers
+├── App.js                  # Root component
+└── index.js                # Entry point
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Contributing
 
-### Code Splitting
+1. Fork the repository
+2. Create your feature branch (git checkout -b feature/amazing-feature)
+3. Commit your changes (git commit -m 'Add some amazing feature')
+4. Push to the branch (git push origin feature/amazing-feature)
+5. Open a Pull Request
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## License
 
-### Analyzing the Bundle Size
+Distributed under the MIT License. See LICENSE for more information.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Acknowledgements
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Create React App
+web3-react
+ethers.js
+Bootstrap

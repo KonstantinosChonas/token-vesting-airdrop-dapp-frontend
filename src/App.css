@@ -1,6 +1,10 @@
 .App {
   text-align: center;
 }
+.app-container {
+  background-color: #fffdf6;
+  min-height: 100vh; /* Optional: Ensures the background covers the full viewport height */
+}
 
 .App-logo {
   height: 40vmin;
